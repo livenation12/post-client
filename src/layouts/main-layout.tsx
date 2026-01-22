@@ -5,7 +5,6 @@ import { Outlet } from 'react-router-dom'
 export default function MainLayout() {
      return (
           <SidebarProvider>
-
                <AppSidebar />
                <main className='w-full'>
                     <section className='p-2 flex items-center justify-between border-b w-full'>

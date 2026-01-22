@@ -6,37 +6,13 @@ import {
      SidebarGroup,
      SidebarGroupContent,
      SidebarGroupLabel,
-     SidebarHeader,
      SidebarMenuButton,
      SidebarMenuItem,
 } from "@/components/ui/sidebar"
-import { BringToFront, ChartBarStacked, LayoutDashboard } from "lucide-react"
+import { sidebarItems } from "@/data/sidebar-menu"
 import { NavLink } from "react-router-dom"
 
-
-
-const menuItems = [
-     {
-          icon: LayoutDashboard,
-          name: "Dashboard",
-          path: "/dashboard",
-     },
-     {
-          icon: BringToFront,
-          name: "Orders",
-          path: "/orders",
-     },
-
-     {
-          icon: ChartBarStacked,
-          name: "Categories",
-          path: "/categories",
-     },
-]
-
 export default function AppSidebar() {
-
-
      return (
           <Sidebar>
                {/* <SidebarHeader className="border-b">
@@ -57,7 +33,7 @@ export default function AppSidebar() {
                     <SidebarGroup>
                          <SidebarGroupLabel>Menu</SidebarGroupLabel>
                          <SidebarGroupContent>
-                              {menuItems.map((item) => (
+                              {sidebarItems.map((item) => (
                                    <SidebarMenuItem key={item.name}>
                                         <SidebarMenuButton>
                                              <NavLink to={item.path} className="w-full"><item.icon className="mr-1 h-4 w-4 inline" /> {item.name}</NavLink>

@@ -130,3 +130,11 @@
   }
 }
 
+/* Page styling */
+.page-header {
+  @apply flex items-center justify-between;
+}
+
+.page-title {
+  @apply text-xl font-semibold;
+}
